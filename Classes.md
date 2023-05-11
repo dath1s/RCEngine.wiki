@@ -1,6 +1,6 @@
 # class Matrix
 
-Initialization variants
+## Initialization variants
 ```python
 m1 = Matrix(elements=[[1,2],[3,4]])
 m2 = Matrix(2)
@@ -14,18 +14,18 @@ Matrix_2x2[[0, 0], [0, 0]]
 Matrix_2x3[[0, 0, 0], [0, 0, 0]]
 ```
 
-Class fields:
+## Class fields:
 - `n` - number of rows
 - `m` - number of columns
 - `elements` - matrix array
 
-Arithmetic operations:
+## Arithmetic operations:
 - `Matrix + Matrix`
 - `Matrix * Matrix|int|float`
 - `Matrix - Matrix`
 - `Matrix / Matrix|int|float`
 
-Class methods:
+## Class methods:
 - `get_minor(row_list, col_list) -> Matrix` - return minor created from rows and cols which doesn't exists in row_list and col_list
 - `determinant() -> int|float` - return determinant of the matrix
 - `transpose() -> Matrix` - return transposed matrix
