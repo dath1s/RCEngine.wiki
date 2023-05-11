@@ -135,6 +135,7 @@ basis:
 - `as_vector(point) -> Vector` - return point represented as a vector
 
 # class CoordinateSystem
+## Initialization variants
 ```python
 v1 = Vector(elements=[1, 0, 0])
 v2 = Vector(elements=[0, 1, 0])
