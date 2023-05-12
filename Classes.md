@@ -1,7 +1,7 @@
 # class Matrix
 
 ## Initialization variants
-```python
+```Python
 m1 = Matrix(elements=[[1,2],[3,4]])
 m2 = Matrix(2)
 m3 = Matrix(2, 3)
@@ -42,7 +42,7 @@ Matrix_2x3[[0, 0, 0], [0, 0, 0]]
 # class Vector
 
 ## Initialization variants
-```python
+```Python
 v1 = Vector(elements=[1, 2, 3])
 v2 = Vector(elements=[[1], [2], [3]])
 v3 = Vector(3)
